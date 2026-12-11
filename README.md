@@ -99,7 +99,7 @@ Explored text preprocessing, numerical representation of textual information, an
 
 All seven completed projects and their corresponding Google Colab notebooks are organized in my Google Drive portfolio folder.<br>
 
-[View All Completed Projects on Google Drive](INSERT_GOOGLE_DRIVE_FOLDER_LINK_HERE)<br>
+[View All Completed Projects on Google Drive](https://drive.google.com/drive/folders/1sZ2PP7W0rPNxzEfNWBzh1H-tNcXjFzIJ?usp=sharing)<br>
 
 ## Conclusion
 
